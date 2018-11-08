@@ -18,11 +18,11 @@
      - **POR HACER**
 
 2. Jonathan Gonzalez:
-     - **POR HACER**
+     - Manejo del Servidor(Liberty Dynamic Web Application), conexiones cliente-servidor y student-driver
   - Clases:
      - **POR HACER**
   - Objetivo General:
-     - **POR HACER**
+     - Asegurar una conexion del servidor al cliente y viceversa. Ademas dar seguimiento a la sesion en la que se encuentra el dispositivo actualmente. Conexion StudentApp y DriverApp
 
 3. José Adrián Trejos:
      - **POR HACER**
