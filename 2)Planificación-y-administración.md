@@ -20,7 +20,11 @@
 2. Jonathan Gonzalez:
      - Manejo del Servidor(Liberty Dynamic Web Application), conexiones cliente-servidor y student-driver
   - Clases:
-     - **POR HACER**
+     - CarpoolingServer
+     - Client_connection
+     - Database
+     - Driver Resource
+     - Student Resource
   - Objetivo General:
      - Asegurar una conexion del servidor al cliente y viceversa. Ademas dar seguimiento a la sesion en la que se encuentra el dispositivo actualmente. Conexion StudentApp y DriverApp
 
