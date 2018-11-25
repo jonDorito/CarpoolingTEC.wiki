@@ -29,12 +29,19 @@
      - Asegurar una conexion del servidor al cliente y viceversa. Ademas dar seguimiento a la sesion en la que se encuentra el dispositivo actualmente. Conexion StudentApp y DriverApp
 
 3. José Adrián Trejos:
-     - **POR HACER**
+     - Utilidad del servidor
   - Clases:
-     - **POR HACER**
+     - Conceccion y Destino
+     - AlgoritmosDijkstra
+     - Grafo (Tiene una lista de connecciones y destinos)
+     - NodoG  (Nodos del Grafo)
+     - Server (se encarga de manejar todas las clases)
+     - Usuarios 
+     - Viajes (Contienen la informacion necesaria para llevar un rejistro)
+     - Nodo y Lista
 
   - Objetivo General:
-     - **POR HACER**
+     - Funcionamiento del servidor
 
 4. Viviana Villalobos Valverde:
      - Estructura de la student App y conexión con el servidor.
