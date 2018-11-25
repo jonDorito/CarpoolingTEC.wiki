@@ -37,8 +37,9 @@
      - **POR HACER**
 
 4. Viviana Villalobos Valverde:
-     - **POR HACER**
+     - Estructura de la student App y conexión con el servidor.
+     - Estructura de la driver App y conexión con el servidor
   - Clases:
      - **POR HACER**
   - Objetivos Generales:
-     - **POR HACER**
+     - Asegurar estructura de ambas aplicaciones así como su conexión exitosa con el servidor creado.
