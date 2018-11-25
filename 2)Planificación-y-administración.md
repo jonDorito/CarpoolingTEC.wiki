@@ -1,7 +1,7 @@
 # Planificación y administración
 
 ### a) Lista de features e historias de usuario:
-**POR HACER**
+[Historias de Usuario](https://drive.google.com/open?id=1SHqladtrzb6KKyHGZLf4MKTgpelamIUQkfwupEka77k)
 ### b) Distribución de historias de usuario por criticalidad:
 **POR HACER**
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
