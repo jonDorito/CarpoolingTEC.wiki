@@ -1,1 +1,7 @@
-**POR HACER**
+# Estructuras de Datos Desarrolladas
+
+### Listas anidadas
+Para el manejo datos, en el proyecto no se podían utilizar, ni listas de java ni arrays, por lo tanto era necesario hacer y utilizar listas anidadas para las principales clases y funciones del juego. Para poder hacer funcionar una lista con nodos conectados, es necesario primero crear una clase lista, la cual contienen como atrubuto un "First", este es un objeto tipo Nodo, los nodos tendran en sus atrubutos data y next, data es el dato el cual la lista esta manejando, y next es el seiguiente nodo en la lista. Para no crear clase lista y nodo de un tipo de objeto especifico, se pueden hacer clases de tipo genérico, a la hora de contruir la lista, se le asigna un tipo de objeto que va a manejar la lista. En carpooling TEC, se usa este tipo de listas en los grafos, en la informacion de los usuarios, y en otras funciones generales. 
+
+### Grafos
+El mapa en la aplicación esta diseñado sobre un grafo dirigido, por lo tanto este posee una lista con todos los detinos y la información necesaria dentro para poder distinguirlos, además también posee una lista con las conecciones en el mapa, estas coneccienes al ser un grafo dirigido, poseen un inicio y un final, es el grafo no se puede ir de final a inicio, si que quiere hacer lo anterior, es necesario que exista esta conección, las conecciones también poseen un peso, el cual se basa en el tiempo en segundos que se tarda en recorrer esa distancia. 
