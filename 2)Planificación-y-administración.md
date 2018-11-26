@@ -44,7 +44,7 @@
      - NodoG  (Nodos del Grafo)
      - Server (se encarga de manejar todas las clases)
      - Usuarios 
-     - Viajes (Contienen la informacion necesaria para llevar un rejistro)
+     - Viajes (Contienen la informacion necesaria para llevar un registro)
      - Nodo y Lista
 
   - Objetivo General:
@@ -54,6 +54,11 @@
      - Estructura de la studentApp y conexión con el servidor.
      - Estructura de la driverApp y conexión con el servidor.
   - Clases:
-     - **POR HACER**
+     - MainScreen
+     - ProfileScreen
+     - NewTripScreen
+     - Drive
+     - ReviewScreen
+     - Map
   - Objetivos Generales:
      - Asegurar estructura de ambas aplicaciones así como su conexión exitosa con el servidor creado.
