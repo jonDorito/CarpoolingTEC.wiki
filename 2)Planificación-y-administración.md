@@ -11,11 +11,18 @@
 ### e) Asignación de tareas a cada miembro:
 
 1. David Quesada:
-     - **POR HACER**
+     - Implementación de registro por LinkedIn y Facebook, registro de carnet por código de barras, parte del interfaz gráfico y lógica del driverApp. 
   - Clases:
-     - **POR HACER**
+     - MainScreen
+     - ProfileScreen
+     - BarcodeReaderScreen
+     - Driver
+     - Vehicle
+     - SingletonClass
+
   - Objetivos Generales:
-     - **POR HACER**
+     - Permitir registro de datos personales importantes para la aplicación por medio de LinkedIn o Facebook.
+     - Habilitar la opción de registrar el número de carnet por medio de un lector de códigos de barras 128 set b.
 
 2. Jonathan Gonzalez:
      - Manejo del Servidor(Liberty Dynamic Web Application), conexiones cliente-servidor y student-driver
@@ -44,8 +51,8 @@
      - Funcionamiento del servidor
 
 4. Viviana Villalobos Valverde:
-     - Estructura de la student App y conexión con el servidor.
-     - Estructura de la driver App y conexión con el servidor
+     - Estructura de la studentApp y conexión con el servidor.
+     - Estructura de la driverApp y conexión con el servidor.
   - Clases:
      - **POR HACER**
   - Objetivos Generales:
