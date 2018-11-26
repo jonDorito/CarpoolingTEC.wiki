@@ -1,4 +1,4 @@
-# Algoritmos de Lógica del Juego
+# Algoritmos de Lógica CarpoolingTEC
 
 ## Algoritmo Dijkstra
 Este algoritmo se utiliza para encontrar la ruta más corta desde un nodo inicio, hasta uno final, este algorimo se corre un a vez tomando en cuanta solo en destino de inicio, para después, pedirle que genere un camino desde un destino final, el cual, si no existe, se generará un camino nulo. 
