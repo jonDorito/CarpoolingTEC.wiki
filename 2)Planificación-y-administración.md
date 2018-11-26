@@ -3,9 +3,9 @@
 ### a) Lista de features e historias de usuario:
 [Historias de Usuario](https://drive.google.com/open?id=1SHqladtrzb6KKyHGZLf4MKTgpelamIUQkfwupEka77k)
 ### b) Distribución de historias de usuario por criticalidad:
-**POR HACER**
+[Distribución de historias de usuario por criticalidad](https://drive.google.com/file/d/1jFwDl4RXRPvQDiNVy6FqXTdqmgM_mrWJ/view?usp=sharing)
 ### c) Plan de iteraciones que agrupan cada bloque de historias de usuario (Desarrollo incremental):
-**POR HACER**
+[Plan de iteraciones](https://drive.google.com/file/d/1vKLQXt9-icCCfePvY-UhGD7LUGPswG25/view?usp=sharing)
 ### d) Descomposición de cada user story en tareas:
 [Descomposicion de User Stories en tareas](https://drive.google.com/open?id=1_9TALExr3o81C4UYADwIOlQZe-zty7C9)
 ### e) Asignación de tareas a cada miembro:
